@@ -45,4 +45,5 @@ Before assuming everything works perfectly, here's what to check:
 1.  **Check Wins/Losses:** Play a few rounds to make sure the win logic is correct (e.g., if you choose **Stone** and the computer chooses **Scissor**, the result *must* display "You Win").
 2.  **Test Draws:** Force a couple of draws. The result display should clearly state, **"It's a Draw!"**.
 3.  **Verify the Score:** After a win or loss, confirm the correct player's score increments by one.
-4.  **Try
+4.  **Try the Reset:** Click the **"Reset"** button and ensure both scores immediately go back to **0**.
+5.  **Test the Exit:** Click **"Exit"** and make sure the confirmation box appears before the application closes.
